@@ -1,1 +1,1 @@
-Welcome to the radical-markets wiki!
+The following pages document the building blocks of an application that uses Quadratic Finance and Quadratic Voting to enable homeowner associations (HOAs) to make better decisions and the homeowners to have more flexible participation in HOAs dealings. 
