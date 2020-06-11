@@ -47,3 +47,6 @@
     - homeowners to buy voting credits for the decisions they'd like to vote on
 - This community fund used as matching pool for infrastructure improvement proposals.
 - Each stakeholder pays for the role they play in the community - and not a fixed monthly fee.
+
+***
+:arrow_backward: [Home](https://github.com/nglglhtr/radical-markets/wiki/RadicalxChange:-Open-Source-Package) | :arrow_forward: [Questions](https://github.com/nglglhtr/radical-markets/wiki/Questions)
