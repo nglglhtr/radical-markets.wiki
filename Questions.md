@@ -18,3 +18,6 @@
 	* To influence a decision
 * How to slash a bad behaviour?
 	* Any community member can 'vote against' another member, for their behaviour. Decisions as to what threshold of negative votes cause what effect can be taken up by the association.
+
+***
+:arrow_forward: [Information Architecture](https://github.com/nglglhtr/radical-markets/wiki/Information-Architecture)
