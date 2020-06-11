@@ -8,4 +8,6 @@ Members pay a monthly (or yearly) fee as a contribution to the society and to th
 
 A member can be slashed (negatively voted) or encouraged/tipped (positively voted) by other community members. Decisions (of either elections in the community, or any arbitrary decisions) are conducted via a Quadratic Voting round monthly. Improvement proposals are published on the application and  members contribute to the proposals they wish to support the most - funds matched from the community fund.
 
+***
+
 :arrow_forward: [Quick Overview](https://github.com/nglglhtr/radical-markets/wiki/Quick-Overview)
