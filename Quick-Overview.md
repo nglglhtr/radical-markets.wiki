@@ -49,4 +49,4 @@
 - Each stakeholder pays for the role they play in the community - and not a fixed monthly fee.
 
 ***
-:arrow_backward: [Home](https://github.com/nglglhtr/radical-markets/wiki/RadicalxChange:-Open-Source-Package) | :arrow_forward: [Questions](https://github.com/nglglhtr/radical-markets/wiki/Questions)
+:arrow_forward: [Questions](https://github.com/nglglhtr/radical-markets/wiki/Questions)
